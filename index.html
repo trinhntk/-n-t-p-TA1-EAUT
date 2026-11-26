@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bộ đề ôn tập cuối kì - Môn Tiếng Anh 1</title>
+<style>
+:root{--ink:#1f2933;--muted:#5f6b7a;--line:#dfe3e8;--bg:#f6f4ef;--card:#fff;--accent:#1d5c8f;--accent-soft:#e6f0f8;--ok:#1e7a46;--ok-soft:#e5f4eb;--bad:#b3261e;--bad-soft:#fbe9e7;--warn:#9a6700;--warn-soft:#fff4d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 110px}
+header.top{background:var(--accent);color:#fff}
+header.top .wrap{padding:22px 16px 20px}
+header.top a{color:#dbe9f5;text-decoration:none;font-size:14px}
+header.top h1{margin:6px 0 4px;font-size:24px;line-height:1.3}
+header.top p{margin:0;color:#dbe9f5;font-size:14px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+.task h2{font-size:17px;margin:0 0 4px}
+.task .pts{color:var(--muted);font-size:14px;margin:0 0 14px}
+.box{border:1px solid #c9d1d9;border-radius:8px;padding:10px 14px;background:#fbfbf9;margin:8px 0 10px}
+.box p{margin:2px 0}
+.reading{background:#fbfbf9;border-left:4px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:14px}
+.reading p{margin:0 0 10px;text-align:justify}
+.reading h3{margin:0 0 8px;font-style:italic;text-align:center;font-size:16px}
+.q{padding:12px 0;border-top:1px dashed var(--line)}
+.q:first-of-type{border-top:none}
+.qhead{font-weight:600;margin-bottom:6px}
+.qnum{display:inline-block;min-width:34px;font-weight:700;color:var(--accent)}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts.row{flex-direction:row;flex-wrap:wrap}
+.opt{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;background:#fff;min-height:42px}
+.opts.row .opt{flex:1 1 150px}
+.opt:hover{border-color:#9db7cf}
+.opt input{margin-top:4px;accent-color:var(--accent)}
+.opt b{min-width:16px}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.tf{display:flex;gap:8px;margin-top:6px}
+.tf .opt{flex:0 0 120px;justify-content:center}
+.gaptext{line-height:2.4;text-align:justify}
+.gap{white-space:nowrap}
+.gap .n{font-weight:700;color:var(--accent)}
+.gap .h{font-family:Consolas,Menlo,monospace;letter-spacing:.5px;color:var(--muted);margin:0 4px}
+input.txt{font:inherit;border:1px solid #b8c2cc;border-radius:6px;padding:4px 8px;width:140px;background:#fff}
+input.txt:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+input.txt.right{border-color:var(--ok);background:var(--ok-soft)}
+input.txt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.t6grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.t6grid .form{border:1px solid #c9d1d9;border-radius:8px;padding:12px 14px}
+.form .ft{text-align:center;font-weight:700;margin:0}
+.form .fs{text-align:center;font-style:italic;margin:0 0 8px;color:var(--muted)}
+.form .fh{font-weight:700;margin:10px 0 4px}
+.form .fi{text-align:center;font-style:italic;color:var(--muted);margin-top:10px}
+.form .fr{margin:6px 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.form .fr input.txt{flex:1 1 100%;width:auto}
+.fb{display:none;margin-top:8px;padding:10px 12px;border-radius:8px;font-size:15px}
+.done .fb{display:block}
+.fb.ok{background:var(--ok-soft);border:1px solid #b9dfc8}
+.fb.no{background:var(--bad-soft);border:1px solid #f1c3bd}
+.fb .st{font-weight:700}
+.fb.ok .st{color:var(--ok)}.fb.no .st{color:var(--bad)}
+.fb .tag{display:inline-block;margin-top:6px;font-size:13px;color:var(--muted)}
+.t6fbs .fb{margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -2px 10px rgba(0,0,0,.05)}
+.bar .wrap{padding:10px 16px;display:flex;align-items:center;gap:12px}
+.bar .prog{flex:1;font-size:14px;color:var(--muted)}
+.bar .meter{height:6px;background:var(--line);border-radius:3px;margin-top:4px;overflow:hidden}
+.bar .meter i{display:block;height:100%;background:var(--accent);width:0}
+.btn{font:inherit;font-weight:600;border:none;border-radius:8px;padding:10px 18px;cursor:pointer;background:var(--accent);color:#fff}
+.btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.notice{display:none;background:var(--warn-soft);border:1px solid #f0d68a;color:var(--warn);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:15px}
+#result{display:none}
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.big{font-size:44px;font-weight:800;color:var(--accent);line-height:1}
+.big small{font-size:20px;color:var(--muted);font-weight:600}
+.tasks-score{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.tasks-score td,.tasks-score th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tasks-score th{color:var(--muted);font-weight:600;font-size:13px}
+.mini{height:8px;background:var(--line);border-radius:4px;overflow:hidden;min-width:80px}
+.mini i{display:block;height:100%;background:var(--ok)}
+.review li{margin-bottom:12px}
+.review .rt{font-weight:700}
+.review .rq{color:var(--bad);font-size:14px}
+.review .tip{color:var(--ink);font-size:15px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+@media (max-width:640px){.t6grid{grid-template-columns:1fr}.tf .opt{flex:1}header.top h1{font-size:20px}.big{font-size:36px}}
+
+.cards{display:flex;flex-direction:column;gap:12px;margin:22px 0}
+.card{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink);transition:border-color .15s, box-shadow .15s}
+.card:hover{border-color:var(--accent);box-shadow:0 4px 14px rgba(29,92,143,.12)}
+.card .num{flex:0 0 46px;height:46px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center}
+.card .body{flex:1}
+.card .name{font-weight:700;font-size:18px}
+.card .topics{color:var(--muted);font-size:14px}
+.card .last{font-size:13px;color:var(--muted);margin-top:4px}
+.card .last.has{color:var(--ok);font-weight:600}
+.card .go{color:var(--accent);font-weight:600;white-space:nowrap}
+table.struct{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.struct td,table.struct th{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+table.struct th{background:#f0f3f6;font-size:13px;color:var(--muted)}
+@media (max-width:640px){.card .go{display:none}}
+</style></head>
+<body>
+<header class="top"><div class="wrap" style="padding-bottom:26px">
+<h1>Bộ đề ôn tập cuối kì - Môn Tiếng Anh 1</h1>
+<p>Chọn một đề để làm. Nộp bài xong em sẽ thấy ngay điểm từng phần, đáp án, giải thích từng câu và những nội dung cần ôn thêm.</p>
+</div></header>
+<div class="wrap" style="padding-bottom:40px">
+<nav class="cards">
+<a class="card" href="de-1.html">
+<div class="num">1</div>
+<div class="body"><div class="name">1. Đề 1</div><div class="topics">Daily routine · Abilities · Grandma's treasure box</div>
+<div class="last" data-n="1">Chưa làm</div></div><div class="go">Làm bài →</div></a>
+<a class="card" href="de-2.html">
+<div class="num">2</div>
+<div class="body"><div class="name">2. Đề 2</div><div class="topics">Free time · A trip to remember · My apartment</div>
+<div class="last" data-n="2">Chưa làm</div></div><div class="go">Làm bài →</div></a>
+<a class="card" href="de-3.html">
+<div class="num">3</div>
+<div class="body"><div class="name">3. Đề 3</div><div class="topics">Famous people · Family party · Super fans</div>
+<div class="last" data-n="3">Chưa làm</div></div><div class="go">Làm bài →</div></a>
+<a class="card" href="de-4.html">
+<div class="num">4</div>
+<div class="body"><div class="name">4. Đề 4</div><div class="topics">A special day · Shopping for clothes · Music</div>
+<div class="last" data-n="4">Chưa làm</div></div><div class="go">Làm bài →</div></a>
+<a class="card" href="de-5.html">
+<div class="num">5</div>
+<div class="body"><div class="name">5. Đề 5</div><div class="topics">A beach trip · Going out or staying in · Food</div>
+<div class="last" data-n="5">Chưa làm</div></div><div class="go">Làm bài →</div></a>
+</nav>
+<h2 style="font-size:17px">Cấu trúc mỗi đề (Task 1–6, 70 điểm)</h2>
+<table class="struct">
+<tr><th>Phần</th><th>Dạng bài</th><th>Điểm</th></tr>
+<tr><td>Task 1</td><td>Đọc 5 văn bản ngắn (tin nhắn, biển báo, quảng cáo), chọn A/B/C</td><td>10</td></tr>
+<tr><td>Task 2</td><td>Đọc đoạn văn, chọn True/False</td><td>10</td></tr>
+<tr><td>Task 3</td><td>Đọc đoạn văn, chọn A/B/C</td><td>10</td></tr>
+<tr><td>Task 4</td><td>Chọn từ/cụm từ đúng (ngữ pháp, từ vựng, từ nối)</td><td>10</td></tr>
+<tr><td>Task 5</td><td>Điền từ còn thiếu theo chữ cái gợi ý</td><td>10</td></tr>
+<tr><td>Task 6</td><td>Đọc email, điền thông tin vào form</td><td>20</td></tr>
+</table>
+<p style="color:var(--muted);font-size:14px">Task 7 (Writing, 30 điểm) ôn theo đề cương riêng.</p>
+</div>
+<script>
+document.querySelectorAll('.last').forEach(e => {
+  try { const r = JSON.parse(localStorage.getItem('ta1-de-' + e.dataset.n)); if (r) { e.textContent = 'Lần làm gần nhất: ' + r.total + '/70'; e.classList.add('has'); } } catch (x) {}
+});
+</script>
+</body></html>

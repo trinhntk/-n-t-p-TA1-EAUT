@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đề 2 – Bộ đề ôn tập cuối kì Tiếng Anh 1</title>
+<style>
+:root{--ink:#1f2933;--muted:#5f6b7a;--line:#dfe3e8;--bg:#f6f4ef;--card:#fff;--accent:#1d5c8f;--accent-soft:#e6f0f8;--ok:#1e7a46;--ok-soft:#e5f4eb;--bad:#b3261e;--bad-soft:#fbe9e7;--warn:#9a6700;--warn-soft:#fff4d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 110px}
+header.top{background:var(--accent);color:#fff}
+header.top .wrap{padding:22px 16px 20px}
+header.top a{color:#dbe9f5;text-decoration:none;font-size:14px}
+header.top h1{margin:6px 0 4px;font-size:24px;line-height:1.3}
+header.top p{margin:0;color:#dbe9f5;font-size:14px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+.task h2{font-size:17px;margin:0 0 4px}
+.task .pts{color:var(--muted);font-size:14px;margin:0 0 14px}
+.box{border:1px solid #c9d1d9;border-radius:8px;padding:10px 14px;background:#fbfbf9;margin:8px 0 10px}
+.box p{margin:2px 0}
+.reading{background:#fbfbf9;border-left:4px solid var(--accent);padding:12px 16px;border-radius:0 8px 8px 0;margin-bottom:14px}
+.reading p{margin:0 0 10px;text-align:justify}
+.reading h3{margin:0 0 8px;font-style:italic;text-align:center;font-size:16px}
+.q{padding:12px 0;border-top:1px dashed var(--line)}
+.q:first-of-type{border-top:none}
+.qhead{font-weight:600;margin-bottom:6px}
+.qnum{display:inline-block;min-width:34px;font-weight:700;color:var(--accent)}
+.opts{display:flex;flex-direction:column;gap:6px}
+.opts.row{flex-direction:row;flex-wrap:wrap}
+.opt{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;background:#fff;min-height:42px}
+.opts.row .opt{flex:1 1 150px}
+.opt:hover{border-color:#9db7cf}
+.opt input{margin-top:4px;accent-color:var(--accent)}
+.opt b{min-width:16px}
+.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.tf{display:flex;gap:8px;margin-top:6px}
+.tf .opt{flex:0 0 120px;justify-content:center}
+.gaptext{line-height:2.4;text-align:justify}
+.gap{white-space:nowrap}
+.gap .n{font-weight:700;color:var(--accent)}
+.gap .h{font-family:Consolas,Menlo,monospace;letter-spacing:.5px;color:var(--muted);margin:0 4px}
+input.txt{font:inherit;border:1px solid #b8c2cc;border-radius:6px;padding:4px 8px;width:140px;background:#fff}
+input.txt:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+input.txt.right{border-color:var(--ok);background:var(--ok-soft)}
+input.txt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.t6grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.t6grid .form{border:1px solid #c9d1d9;border-radius:8px;padding:12px 14px}
+.form .ft{text-align:center;font-weight:700;margin:0}
+.form .fs{text-align:center;font-style:italic;margin:0 0 8px;color:var(--muted)}
+.form .fh{font-weight:700;margin:10px 0 4px}
+.form .fi{text-align:center;font-style:italic;color:var(--muted);margin-top:10px}
+.form .fr{margin:6px 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.form .fr input.txt{flex:1 1 100%;width:auto}
+.fb{display:none;margin-top:8px;padding:10px 12px;border-radius:8px;font-size:15px}
+.done .fb{display:block}
+.fb.ok{background:var(--ok-soft);border:1px solid #b9dfc8}
+.fb.no{background:var(--bad-soft);border:1px solid #f1c3bd}
+.fb .st{font-weight:700}
+.fb.ok .st{color:var(--ok)}.fb.no .st{color:var(--bad)}
+.fb .tag{display:inline-block;margin-top:6px;font-size:13px;color:var(--muted)}
+.t6fbs .fb{margin-top:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -2px 10px rgba(0,0,0,.05)}
+.bar .wrap{padding:10px 16px;display:flex;align-items:center;gap:12px}
+.bar .prog{flex:1;font-size:14px;color:var(--muted)}
+.bar .meter{height:6px;background:var(--line);border-radius:3px;margin-top:4px;overflow:hidden}
+.bar .meter i{display:block;height:100%;background:var(--accent);width:0}
+.btn{font:inherit;font-weight:600;border:none;border-radius:8px;padding:10px 18px;cursor:pointer;background:var(--accent);color:#fff}
+.btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.notice{display:none;background:var(--warn-soft);border:1px solid #f0d68a;color:var(--warn);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:15px}
+#result{display:none}
+.score{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.big{font-size:44px;font-weight:800;color:var(--accent);line-height:1}
+.big small{font-size:20px;color:var(--muted);font-weight:600}
+.tasks-score{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+.tasks-score td,.tasks-score th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tasks-score th{color:var(--muted);font-weight:600;font-size:13px}
+.mini{height:8px;background:var(--line);border-radius:4px;overflow:hidden;min-width:80px}
+.mini i{display:block;height:100%;background:var(--ok)}
+.review li{margin-bottom:12px}
+.review .rt{font-weight:700}
+.review .rq{color:var(--bad);font-size:14px}
+.review .tip{color:var(--ink);font-size:15px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+@media (max-width:640px){.t6grid{grid-template-columns:1fr}.tf .opt{flex:1}header.top h1{font-size:20px}.big{font-size:36px}}
+</style></head>
+<body>
+<header class="top"><div class="wrap">
+<a href="index.html">← Về mục lục</a>
+<h1>Đề 2 – Bộ đề ôn tập cuối kì</h1>
+<p>Môn Tiếng Anh 1 · Task 1–6 · 30 câu · 70 điểm</p>
+</div></header>
+<div class="wrap">
+<section class="task" id="result">
+<h2>Kết quả của bạn</h2>
+<div class="score"><div class="big" id="total"></div><div id="scale" style="color:var(--muted)"></div></div>
+<table class="tasks-score" id="tscore"></table>
+<h2 style="margin-top:18px">Nội dung cần ôn tập</h2>
+<ul class="review" id="review"></ul>
+<p style="color:var(--muted);font-size:14px">Kéo xuống từng câu để xem đáp án và lời giải thích.</p>
+<div class="actions"><button class="btn ghost" id="toTop">Xem lại bài làm</button><button class="btn" id="redo">Làm lại đề này</button><a class="btn ghost" href="index.html" style="text-decoration:none">Chọn đề khác</a></div>
+</section>
+<div id="paper"></div>
+</div>
+<div class="bar"><div class="wrap"><div class="prog"><span id="prog"></span><div class="meter"><i id="meter"></i></div><div class="notice" id="notice"></div></div><button class="btn" id="submit">Nộp bài</button></div></div>
+<script>window.EXAM = {"n": 2, "t1": [{"text": ["Mom,", "I'm at Lily's house. We're doing our English project. Can you pick me up at 8 p.m.? Her address is 12 King Street.", "Sam"], "opts": ["Sam is doing homework with Lily.", "Sam wants Lily to come to his house.", "Sam's mom is at Lily's house now."], "key": 0, "ex": "\"We're doing our English project\" ở nhà Lily → Sam đang làm bài cùng Lily. B sai: Sam nhờ mẹ đến đón. C sai: mẹ chưa ở đó.", "tag": "msg"}, {"text": ["CITY MUSEUM", "Please don't take photos inside. Bags must go in the lockers on the ground floor."], "opts": ["You must put your bag in a locker.", "You can take photos inside the museum.", "There are lockers on every floor."], "key": 0, "ex": "\"Bags must go in the lockers\" → phải để túi vào tủ khóa. B sai: không được chụp ảnh bên trong. C sai: tủ khóa chỉ ở tầng trệt (ground floor).", "tag": "sign"}, {"text": ["Yoga for beginners! Every Wednesday, 6–7 p.m. at Park Sports Center.", "First class is free. Bring a towel and water."], "opts": ["The yoga class is two hours long.", "You don't pay for your first class.", "The sports center gives you water and a towel."], "key": 1, "ex": "\"First class is free.\" A sai: lớp từ 6 đến 7 giờ = 1 tiếng. C sai: học viên tự mang khăn và nước.", "tag": "sign"}, {"text": ["Hi Jack,", "Thanks for the birthday party invitation! I can come, but I can't stay late. I have a football match early on Sunday morning. See you on Saturday!", "Tom"], "opts": ["Tom can't go to the party because of football.", "Tom's football match is on Saturday evening.", "Tom will go to Jack's party but leave early."], "key": 2, "ex": "\"I can come, but I can't stay late\" → Tom đến dự nhưng về sớm. A sai: Tom vẫn đến. B sai: trận bóng vào sáng Chủ nhật.", "tag": "msg"}, {"text": ["LIBRARY NOTICE", "From Monday, the library closes at 5 p.m., not 7 p.m. You can return books in the box outside the door."], "opts": ["The library opens at 5 p.m. from Monday.", "You can give back books when the library is closed.", "The library is closed on Mondays."], "key": 1, "ex": "Có hộp trả sách bên ngoài cửa → trả sách được cả khi thư viện đóng cửa. A sai: 5 giờ là giờ đóng cửa. C sai: \"From Monday\" = bắt đầu từ thứ Hai.", "tag": "sign"}], "t2": {"text": ["Hi, I'm Leo. I love weekends because my week is busy with school. On Saturday mornings, I often play football with my friends in the park. It's my favorite sport! After that, I come home and help my mom and dad cook a big lunch.", "In the afternoon, I sometimes listen to music in my room. Other times, I watch videos online about animals. My younger sister, Mia, likes reading books and drawing pictures. When the weather is bad, we stay at home and play board games together.", "On Sundays, my family usually relaxes at home. My dad works in the garden and my mom makes delicious cakes. I think spending time with your family is very important."], "qs": [{"s": "Leo often plays football on Saturday mornings.", "ans": true, "ex": "\"On Saturday mornings, I often play football with my friends.\"", "tag": "tf"}, {"s": "Leo has lunch with his friends after football.", "ans": false, "ex": "Sau khi đá bóng, Leo về nhà nấu bữa trưa với bố mẹ, không phải ăn với bạn.", "tag": "tf"}, {"s": "Leo watches videos about sports in the afternoon.", "ans": false, "ex": "Leo xem video về động vật (animals), không phải về thể thao.", "tag": "tf"}, {"s": "Leo and Mia play board games on bad weather days.", "ans": true, "ex": "\"When the weather is bad, we stay at home and play board games together.\"", "tag": "tf"}, {"s": "Leo's mom makes delicious cakes on Sundays.", "ans": true, "ex": "\"On Sundays… my mom makes delicious cakes.\"", "tag": "tf"}]}, "t3": {"title": "A trip to remember", "text": ["Last summer, Linda and her best friend Kate went on vacation to a small island in Thailand. They were very excited, but the trip didn't start well.", "First, their plane was four hours late, so they arrived at the hotel at midnight. Then, the hotel couldn't find their booking! The receptionist was very kind and gave them a room for the night, but it was small and there wasn't any hot water.", "The next morning, things got better. They moved to a beautiful room with a view of the sea. They spent three days swimming, eating fresh fish and taking photos. On the fourth day, they went on a boat trip to see the dolphins. But it was very windy and Kate felt sick, so they didn't see any dolphins.", "On the last evening, they had dinner on the beach and watched the sunset. \"It wasn't a perfect trip,\" Linda said, \"but we had a lot of fun, and now we have lots of funny stories!\""], "qs": [{"q": "Why did Linda and Kate arrive at the hotel at midnight?", "opts": ["Their plane was late.", "They took the wrong bus.", "The hotel was far from the airport."], "key": 0, "ex": "\"…their plane was four hours late, so they arrived at the hotel at midnight.\"", "tag": "mcq"}, {"q": "What was the problem with their first room?", "opts": ["It didn't have a window.", "There was no hot water.", "It was very expensive."], "key": 1, "ex": "\"…there wasn't any hot water.\"", "tag": "mcq"}, {"q": "What could they see from their new room?", "opts": ["The mountains", "The airport", "The sea"], "key": 2, "ex": "\"…a beautiful room with a view of the sea.\"", "tag": "mcq"}, {"q": "Why didn't they see any dolphins?", "opts": ["The boat was full.", "The weather was bad.", "They arrived too late."], "key": 1, "ex": "\"…it was very windy and Kate felt sick\" → thời tiết xấu (gió to).", "tag": "mcq"}, {"q": "How did Linda feel about the trip in the end?", "opts": ["She had a good time.", "She wanted to go home early.", "She was angry with Kate."], "key": 0, "ex": "\"…but we had a lot of fun\" → Linda vẫn thấy vui dù chuyến đi không hoàn hảo.", "tag": "mcq"}]}, "t4": [{"stem": ["I put my clothes in the ________ in my bedroom."], "opts": ["closet", "fridge", "sofa"], "key": 0, "ex": "closet = tủ quần áo. fridge = tủ lạnh; sofa = ghế sofa.", "tag": "voc_home"}, {"stem": ["Look! The children ________ in the garden."], "opts": ["play", "are playing", "plays"], "key": 1, "ex": "\"Look!\" → hành động đang xảy ra → hiện tại tiếp diễn: are + V-ing (children là số nhiều).", "tag": "g_presprog"}, {"stem": ["A: ________ you speak Chinese?", "B: Yes, a little."], "opts": ["Are", "Is", "Can"], "key": 2, "ex": "Hỏi về khả năng: Can you speak…? \"Are you speak\" và \"Is you speak\" đều sai ngữ pháp.", "tag": "g_can"}, {"stem": ["I'm hungry. Can I have a ________ of pizza, please?"], "opts": ["cup", "slice", "bottle"], "key": 1, "ex": "a slice of pizza = một miếng pizza. a cup of tea; a bottle of water.", "tag": "voc_food"}, {"stem": ["First, I have breakfast. ________, I go to work."], "opts": ["Then", "Because", "But"], "key": 0, "ex": "Chỉ trình tự hành động: First…, Then… (sau đó).", "tag": "link"}], "t5": {"parts": ["I live in a small apartment in the center of Hanoi. ", " are two bedrooms, a living room and a kitchen. My bedroom is small, but I love it. My bed is ", " to the window, so I can see the street. There is a big desk, and I do my homework there. In the living room, there is a sofa and a TV. We ", " movies there on the weekend. My apartment is near a park and a supermarket. I like my neighborhood ", " it's friendly, but there are many cars, so it's ", " at night."], "gaps": [{"ans": "There", "hint": "T _ _ _ e", "cap": false, "ex": "There are + danh từ số nhiều (two bedrooms…). Đầu câu nên viết hoa.", "tag": "g_there"}, {"ans": "next", "hint": "n _ _ t", "cap": false, "ex": "next to = bên cạnh (giới từ chỉ vị trí).", "tag": "func"}, {"ans": "watch", "hint": "w _ _ _ h", "cap": false, "ex": "watch movies = xem phim (động từ nguyên thể sau We).", "tag": "colloc"}, {"ans": "because", "hint": "b _ _ _ _ _ e", "cap": false, "ex": "Nêu lý do thích khu phố → because it's friendly.", "tag": "link"}, {"ans": "noisy", "hint": "n _ _ _ y", "cap": false, "ex": "Nhiều xe cộ → ồn ào vào ban đêm: noisy.", "tag": "colloc"}]}, "t6": {"left": ["From: Maria Gomez", "To: Star Dance Studio", "", "Hello,", "I'd like to book a hip-hop class for my son, David Gomez. He is 12 years old. He can dance a little, but he can't do any difficult moves, so a class for beginners is good for him. He is free on Saturday mornings. Is the 10.30 class OK? David loves music and he dances in his room every day. He also wants to make new friends. How much is one class? Please call me after 5 p.m. My phone number is 0912 456 789.", "Thanks,", "Maria Gomez"], "title": "STAR DANCE STUDIO", "subtitle": "Class Booking Form", "rows": [["h", "Student information"], ["q", "Student's name:", 0], ["q", "Age:", 1], ["g", "Class: Hip-hop"], ["q", "Level:", 2], ["q", "Day and time:", 3], ["h", "Parent's Contact Details"], ["g", "Parent's name: Maria Gomez"], ["q", "Phone number:", 4], ["i", "See you on the dance floor!"]], "blanks": [{"label": "Student's name:", "show": "David Gomez", "rx": ["^davidgomez$"], "cap": ["David", "Gomez"], "ex": "Người học là con trai: David Gomez (Maria là mẹ). Viết hoa cả tên và họ.", "tag": "f_info"}, {"label": "Age:", "show": "12 (years old)", "rx": ["^(12|twelve)(years?(old)?)?$"], "cap": [], "ex": "\"He is 12 years old.\"", "tag": "f_num"}, {"label": "Level:", "show": "Beginner(s)", "rx": ["^(a)?beginners?(level|class)?$"], "cap": [], "ex": "\"…a class for beginners is good for him.\"", "tag": "f_info"}, {"label": "Day and time:", "show": "Saturday, 10.30 (a.m.)", "rx": ["^(saturday|sat)(morning)?(at)?1030(am)?$"], "cap": ["Sat"], "ex": "\"He is free on Saturday mornings. Is the 10.30 class OK?\" Tên thứ viết hoa.", "tag": "f_num"}, {"label": "Phone number:", "show": "0912 456 789", "rx": ["^0912456789$"], "cap": [], "ex": "Số điện thoại của mẹ trong email: 0912 456 789.", "tag": "f_num"}]}, "units": {"T2": "Unit 5", "T3": "Unit 12", "T5": "Unit 6", "T6": "Unit 7"}};
+window.TAGS = {"msg": ["Đọc hiểu tin nhắn, email ngắn", "Đọc kỹ ai viết cho ai và người viết muốn gì (nhờ, hỏi, mời, báo tin). Gạch chân động từ chính và mốc thời gian."], "sign": ["Đọc hiểu biển báo, thông báo, quảng cáo", "Để ý các từ phủ định và điều kiện: No…, not, only, free, closed, from… to…, before…. Mỗi phương án sai thường đổi một chi tiết nhỏ (giờ, ngày, ai, ở đâu)."], "tf": ["Đọc tìm chi tiết (True/False)", "Tìm câu trong bài có cùng ý với câu hỏi rồi so từng chi tiết: số, ngày, người, nơi chốn. Chỉ cần sai một chi tiết là FALSE."], "mcq": ["Đọc hiểu đoạn văn (chọn A, B, C)", "Đọc câu hỏi trước, tìm đoạn chứa từ khóa, rồi loại các phương án không có trong bài. Chú ý câu hỏi có NOT."], "voc_job": ["Từ vựng: nghề nghiệp", "Ôn tên nghề kèm nơi làm việc: nurse – hospital, pilot – airport/plane, chef – kitchen, waiter – restaurant, teacher – school."], "voc_routine": ["Từ vựng: hoạt động hằng ngày", "Ôn các cụm: wake up, get up, brush your teeth, have a shower, have breakfast, catch the bus, go to bed."], "voc_home": ["Từ vựng: đồ đạc trong nhà", "Ôn tên đồ đạc theo phòng: closet, bed, desk (bedroom); sofa, TV (living room); fridge, stove (kitchen)."], "voc_food": ["Từ vựng: đồ ăn và cách nói số lượng", "Ôn cụm chỉ lượng: a slice of pizza/bread, a cup of coffee/tea, a bottle of water, a bowl of noodles/soup."], "voc_clothes": ["Từ vựng: quần áo", "Ôn quần áo theo thời tiết: coat, jacket, sweater (lạnh); shorts, T-shirt, sandals (nóng)."], "voc_place": ["Từ vựng: địa điểm trong thành phố", "Ôn địa điểm và việc làm ở đó: library – borrow books, bank – get money, bakery – buy bread, pharmacy – buy medicine."], "voc_ent": ["Từ vựng: thể thao, giải trí", "Ôn các nhóm từ: sport (soccer, tennis), music (pop, rock), movie (action, comedy)."], "voc_travel": ["Từ vựng: du lịch", "Ôn các từ: hotel, airport, station, passport, ticket, souvenir, sightseeing."], "g_there": ["Ngữ pháp: There is / There are", "There is + danh từ số ít/không đếm được; There are + danh từ số nhiều. Phủ định: there isn't / there aren't."], "g_past": ["Ngữ pháp: Quá khứ đơn – động từ bất quy tắc", "Dấu hiệu: yesterday, last night/week, ago. Học thuộc bảng động từ bất quy tắc: see–saw, go–went, buy–bought, eat–ate."], "g_presprog": ["Ngữ pháp: Hiện tại tiếp diễn", "am/is/are + V-ing cho hành động đang xảy ra. Dấu hiệu: Look!, now, right now, at the moment."], "g_can": ["Ngữ pháp: can / can't", "can + V nguyên thể để nói về khả năng. Câu hỏi: Can you…? – Yes, I can. / No, I can't."], "g_poss": ["Ngữ pháp: Tính từ sở hữu", "my, your, his, her, its, our, their + danh từ. Phân biệt their (của họ), they (họ) và there (ở đó)."], "g_ing": ["Ngữ pháp: like / love / enjoy / hate + V-ing", "Sau like, love, enjoy, hate dùng V-ing: I love reading. She hates cooking."], "g_was": ["Ngữ pháp: was / were", "I/he/she/it + was; you/we/they + were. Câu hỏi: Where were you? – I was at home."], "g_count": ["Ngữ pháp: Danh từ đếm được / không đếm được", "How many + danh từ đếm được số nhiều (books); How much + danh từ không đếm được (money, water, time)."], "g_pres3": ["Ngữ pháp: Hiện tại đơn ngôi thứ 3 số ít", "he/she/it + V-s/es; phủ định: doesn't + V nguyên thể (He doesn't drink coffee)."], "g_objpro": ["Ngữ pháp: Đại từ tân ngữ", "me, you, him, her, it, us, them đứng sau động từ hoặc giới từ: I listen to it. I like them."], "link": ["Từ nối: and, but, so, because, then, after, also", "and = thêm ý; but = đối lập; so = kết quả; because = lý do; then / after that = trình tự; also = cũng (đứng trước động từ thường)."], "colloc": ["Cụm từ cố định (collocation)", "Học động từ theo cụm: have a shower, catch the bus, watch movies, tell someone something, drink a cup of coffee."], "func": ["Từ chức năng: giới từ, đại từ, từ nối nhỏ", "Ôn giới từ hay gặp: with (cùng với), from (đến từ), next to (bên cạnh); và các đại từ, tính từ sở hữu."], "freq": ["Trạng từ tần suất", "always, usually, often, sometimes, never đứng trước động từ thường và sau động từ be: I always have…, I'm never late."], "f_cap": ["Điền form: viết hoa tên riêng", "Viết hoa chữ cái đầu của tên người, tên đường, quốc tịch (Japanese), thứ (Saturday), tháng (July)."], "f_num": ["Điền form: số, ngày, giờ, số điện thoại", "Chép chính xác từng chữ số; viết giờ dạng 10.30 / 11 a.m.; ngày dạng July 18th. Nếu bài cần tính (số đêm, số người) thì tính lại cẩn thận."], "f_info": ["Điền form: chọn đúng thông tin", "Xác định đúng người cần điền (người viết hay người được nhắc đến) và chép đúng email, địa chỉ, từng ký tự."]};</script>
+<script>
+const D = window.EXAM, L = "ABC", TAGS = window.TAGS;
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, a = {}, ...kids) => { const e = document.createElement(t); for (const k in a) { if (k === 'class') e.className = a[k]; else if (k === 'html') e.innerHTML = a[k]; else e.setAttribute(k, a[k]); } kids.flat().forEach(k => e.append(k)); return e; };
+const items = []; // {id, task, pts, check(), answered(), show(), tag, ex, label}
+const POINTS = {1:2,2:2,3:2,4:2,5:2,6:4};
+const TASKTITLE = {1:"Đọc hiểu văn bản ngắn",2:"Đọc hiểu True/False",3:"Đọc hiểu chọn đáp án",4:"Ngữ pháp, từ vựng, từ nối",5:"Điền từ theo gợi ý",6:"Điền thông tin vào form"};
+
+function fbBox(it) { const b = el('div', {class: 'fb'}); it.fb = b; return b; }
+function fillFb(it, ok, correctText) {
+  it.fb.className = 'fb ' + (ok ? 'ok' : 'no');
+  it.fb.innerHTML = '';
+  it.fb.append(el('div', {class: 'st'}, ok ? '✓ Đúng' : '✗ Chưa đúng'));
+  if (!ok) it.fb.append(el('div', {}, el('b', {}, 'Đáp án: '), correctText));
+  if (it.extra) it.fb.append(el('div', {}, it.extra));
+  it.fb.append(el('div', {}, el('b', {}, 'Giải thích: '), it.ex));
+  it.fb.append(el('span', {class: 'tag'}, 'Kiến thức: ' + TAGS[it.tag][0]));
+}
+
+function choiceGroup(name, opts, row) {
+  const wrap = el('div', {class: 'opts' + (row ? ' row' : '')});
+  const labels = opts.map((o, i) => {
+    const inp = el('input', {type: 'radio', name, value: i});
+    const lb = el('label', {class: 'opt'}, inp, el('b', {}, L[i]), el('span', {}, o));
+    inp.addEventListener('change', () => { labels.forEach(l => l.classList.remove('sel')); lb.classList.add('sel'); progress(); });
+    wrap.append(lb); return lb;
+  });
+  return {wrap, labels, val: () => { const c = wrap.querySelector('input:checked'); return c ? +c.value : null; }};
+}
+
+function mcItem(container, num, task, headNodes, opts, key, ex, tag, row) {
+  const q = el('div', {class: 'q'});
+  q.append(el('div', {class: 'qhead'}, el('span', {class: 'qnum'}, num + '.'), ...headNodes));
+  const g = choiceGroup('q' + num, opts, row);
+  q.append(g.wrap);
+  const it = {num, task, ex, tag, q};
+  q.append(fbBox(it));
+  it.answered = () => g.val() !== null;
+  it.check = () => g.val() === key;
+  it.show = () => { const v = g.val(); g.labels.forEach((l, i) => { l.querySelector('input').disabled = true; if (i === key) l.classList.add('right'); else if (i === v) l.classList.add('wrong'); }); fillFb(it, v === key, L[key] + ' – ' + opts[key]); q.classList.add('done'); };
+  items.push(it); container.append(q);
+}
+
+const norm = s => s.toLowerCase().replace(/[\s.,\-()'’:\/]/g, '');
+function capOk(raw, caps) { const low = raw.toLowerCase(); return caps.every(w => !low.includes(w.toLowerCase()) || raw.includes(w)); }
+
+function section(n, title, pts) {
+  const s = el('section', {class: 'task', id: 'task' + n});
+  s.append(el('h2', {}, `TASK ${n}: ${title}`), el('p', {class: 'pts'}, pts));
+  $('#paper').append(s); return s;
+}
+
+function build() {
+  // TASK 1
+  let s = section(1, 'Read five short texts. Choose the correct statement (A, B or C).', '10 points, 2 points for each');
+  D.t1.forEach((q, i) => {
+    const box = el('div', {class: 'box'}, ...q.text.map(t => el('p', (t === t.toUpperCase() && t.length < 40) ? {style: 'font-weight:700'} : {}, t)));
+    mcItem(s, i + 1, 1, [], q.opts, q.key, q.ex, q.tag, false);
+    s.lastChild.insertBefore(box, s.lastChild.children[1]);
+  });
+  // TASK 2
+  s = section(2, 'Read the text and decide whether the statement is True or False.', '10 points, 2 points for each');
+  s.append(el('div', {class: 'reading'}, ...D.t2.text.map(t => el('p', {}, t))));
+  D.t2.qs.forEach((q, i) => {
+    const num = i + 6, key = q.ans ? 0 : 1;
+    const qd = el('div', {class: 'q'});
+    qd.append(el('div', {class: 'qhead'}, el('span', {class: 'qnum'}, num + '.'), q.s));
+    const g = choiceGroup('q' + num, ['TRUE', 'FALSE'], true); g.wrap.className = 'tf';
+    g.labels.forEach(l => l.querySelector('b').remove());
+    qd.append(g.wrap);
+    const it = {num, task: 2, ex: q.ex, tag: q.tag, q: qd};
+    qd.append(fbBox(it));
+    it.answered = () => g.val() !== null;
+    it.check = () => g.val() === key;
+    it.show = () => { const v = g.val(); g.labels.forEach((l, j) => { l.querySelector('input').disabled = true; if (j === key) l.classList.add('right'); else if (j === v) l.classList.add('wrong'); }); fillFb(it, v === key, q.ans ? 'TRUE' : 'FALSE'); qd.classList.add('done'); };
+    items.push(it); s.append(qd);
+  });
+  // TASK 3
+  s = section(3, 'Read the text and choose the correct answer (A, B or C).', '10 points, 2 points for each');
+  s.append(el('div', {class: 'reading'}, el('h3', {}, D.t3.title), ...D.t3.text.map(t => el('p', {}, t))));
+  D.t3.qs.forEach((q, i) => mcItem(s, i + 11, 3, [q.q], q.opts, q.key, q.ex, q.tag, Math.max(...q.opts.map(o => o.length)) <= 16));
+  // TASK 4
+  s = section(4, 'Complete the sentences with the correct words/phrases (A, B or C).', '10 points, 2 points for each');
+  D.t4.forEach((q, i) => {
+    const head = [q.stem[0]]; q.stem.slice(1).forEach(x => head.push(el('br'), el('span', {class: 'qnum'}, ''), x));
+    mcItem(s, i + 16, 4, head, q.opts, q.key, q.ex, q.tag, true);
+  });
+  // TASK 5
+  s = section(5, 'Read the text. For each gap, fill in the correct missing word that fits the clues.', '10 points, 2 points for each');
+  const p = el('div', {class: 'reading gaptext'});
+  const fbs = el('div', {class: 't6fbs'});
+  D.t5.parts.forEach((part, i) => {
+    p.append(part);
+    if (i < D.t5.gaps.length) {
+      const g = D.t5.gaps[i], num = 21 + i;
+      const inp = el('input', {class: 'txt', type: 'text', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Câu ' + num});
+      inp.style.width = Math.max(90, g.ans.length * 13 + 30) + 'px';
+      inp.addEventListener('input', progress);
+      p.append(el('span', {class: 'gap'}, el('span', {class: 'n'}, num), el('span', {class: 'h'}, '(' + g.hint + ')'), inp));
+      const wrapFb = el('div', {class: 'q'});
+      const it = {num, task: 5, ex: g.ex, tag: g.tag, q: wrapFb};
+      wrapFb.append(el('div', {class: 'qhead'}, el('span', {class: 'qnum'}, num + '.'), el('span', {class: 'h'}, g.hint)), fbBox(it));
+      it.answered = () => inp.value.trim() !== '';
+      it.check = () => { it.extra = ''; const v = inp.value.trim(); if (v.toLowerCase() !== g.ans.toLowerCase()) return false; if (g.cap && v[0] !== v[0].toUpperCase()) { it.extra = 'Từ đúng nhưng cần viết hoa chữ cái đầu.'; return false; } return true; };
+      it.show = () => { const ok = it.check(); inp.disabled = true; inp.classList.add(ok ? 'right' : 'wrong'); fillFb(it, ok, g.ans); wrapFb.classList.add('done'); };
+      items.push(it); fbs.append(wrapFb);
+    }
+  });
+  s.append(p, fbs);
+  // TASK 6
+  s = section(6, 'Read the text. Fill in the form with the information from the text.', '20 points, 4 points for each');
+  const grid = el('div', {class: 't6grid'});
+  grid.append(el('div', {class: 'box'}, ...D.t6.left.map(t => t ? el('p', {}, t) : el('p', {html: '&nbsp;'}))));
+  const form = el('div', {class: 'form'}, el('p', {class: 'ft'}, D.t6.title), el('p', {class: 'fs'}, D.t6.subtitle));
+  const fbs6 = el('div', {class: 't6fbs'});
+  D.t6.rows.forEach(r => {
+    if (r[0] === 'h') form.append(el('p', {class: 'fh'}, r[1]));
+    else if (r[0] === 'g') form.append(el('p', {class: 'fr'}, r[1]));
+    else if (r[0] === 'i') form.append(el('p', {class: 'fi'}, r[1]));
+    else {
+      const b = D.t6.blanks[r[2]], num = 26 + r[2];
+      const inp = el('input', {class: 'txt', type: 'text', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Câu ' + num});
+      inp.addEventListener('input', progress);
+      form.append(el('div', {class: 'fr'}, el('span', {}, r[1]), el('span', {class: 'qnum'}, num), inp));
+      const wrapFb = el('div', {class: 'q'});
+      const it = {num, task: 6, ex: b.ex, tag: b.tag, q: wrapFb};
+      wrapFb.append(el('div', {class: 'qhead'}, el('span', {class: 'qnum'}, num + '.'), r[1]), fbBox(it));
+      it.answered = () => inp.value.trim() !== '';
+      it.check = () => { it.extra = ''; const raw = inp.value.trim(), n = norm(raw); const hit = b.rx.some(x => new RegExp(x).test(n)); if (!hit) return false; if (!capOk(raw, b.cap)) { it.extra = 'Thông tin đúng nhưng chưa viết hoa đúng (tên riêng, quốc tịch, thứ, tháng phải viết hoa).'; return false; } return true; };
+      it.show = () => { const ok = it.check(); inp.disabled = true; inp.classList.add(ok ? 'right' : 'wrong'); fillFb(it, ok, b.show); wrapFb.classList.add('done'); };
+      items.push(it); fbs6.append(wrapFb);
+    }
+  });
+  grid.append(form); s.append(grid, fbs6);
+}
+
+function progress() {
+  const done = items.filter(i => i.answered()).length;
+  $('#prog').textContent = `Đã làm ${done}/${items.length} câu`;
+  $('#meter').style.width = (done / items.length * 100) + '%';
+  $('#notice').style.display = 'none'; armed = false;
+}
+
+let armed = false, submitted = false;
+function submit() {
+  if (submitted) { $('#result').scrollIntoView({behavior: 'smooth'}); return; }
+  const left = items.filter(i => !i.answered()).length;
+  if (left && !armed) { $('#notice').textContent = `Bạn còn ${left} câu chưa làm. Bấm "Nộp bài" lần nữa nếu muốn nộp luôn.`; $('#notice').style.display = 'block'; armed = true; return; }
+  submitted = true; $('#notice').style.display = 'none';
+  const per = {}; for (let t = 1; t <= 6; t++) per[t] = {got: 0, max: 0};
+  const wrongByTag = {};
+  items.forEach(it => { it.extra = ''; const ok = it.check(); it.show(); per[it.task].max += POINTS[it.task]; if (ok) per[it.task].got += POINTS[it.task]; else (wrongByTag[it.tag] = wrongByTag[it.tag] || []).push(it.num); });
+  const total = Object.values(per).reduce((a, b) => a + b.got, 0);
+  $('#total').innerHTML = `${total}<small> / 70</small>`;
+  $('#scale').textContent = `Quy đổi: ${(total / 70 * 10).toFixed(1)} / 10 (chưa tính Task 7 – Writing)`;
+  const tb = $('#tscore'); tb.innerHTML = '<tr><th>Phần</th><th>Nội dung</th><th>Điểm</th><th></th></tr>';
+  for (let t = 1; t <= 6; t++) { const r = per[t]; tb.append(el('tr', {}, el('td', {}, el('a', {href: '#task' + t}, 'Task ' + t)), el('td', {}, TASKTITLE[t]), el('td', {}, `${r.got}/${r.max}`), el('td', {}, el('div', {class: 'mini'}, el('i', {style: `width:${r.got / r.max * 100}%`}))))); }
+  const ul = $('#review'); ul.innerHTML = '';
+  const tags = Object.entries(wrongByTag).sort((a, b) => b[1].length - a[1].length);
+  if (!tags.length) ul.append(el('li', {}, 'Tuyệt vời! Bạn làm đúng tất cả các câu. Hãy luyện thêm Task 7 (Writing).'));
+  tags.forEach(([tg, nums]) => ul.append(el('li', {}, el('div', {class: 'rt'}, TAGS[tg][0]), el('div', {class: 'rq'}, 'Sai ở câu: ' + nums.join(', ')), el('div', {class: 'tip'}, TAGS[tg][1]))));
+  $('#result').style.display = 'block'; $('#submit').textContent = 'Xem kết quả';
+  try { localStorage.setItem('ta1-de-' + D.n, JSON.stringify({total, at: Date.now()})); } catch (e) {}
+  $('#result').scrollIntoView({behavior: 'smooth'});
+}
+
+build(); progress();
+$('#submit').addEventListener('click', submit);
+$('#redo').addEventListener('click', () => { location.reload(); window.scrollTo(0, 0); });
+$('#toTop').addEventListener('click', () => $('#task1').scrollIntoView({behavior: 'smooth'}));
+</script>
+</body></html>
